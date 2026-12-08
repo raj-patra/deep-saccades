@@ -1,4 +1,4 @@
-"""E0 baselines (stage 3.4): uniform, centre-bias Gaussian (sigma chosen on val), per-category mean.
+"""E0 baselines: uniform, centre-bias Gaussian (sigma chosen on val), per-category mean.
 
 Writes results/{machine}_e0_{baseline}/metrics.json + per_image.csv and reports/baselines.md.
 """

@@ -4,9 +4,6 @@ images_dir: images
 heatmap_dir: saliency_maps/heatmaps_7s
 fixmap_dir: saliency_maps/fixmaps_7s
 categories: [desktop, mobile, poster, web]
-# JPEG-stored fixation maps carry compression artifacts; a pixel is a fixation if value > threshold.
-# The originals are 0/255; re-encoding clean PNG maps as JPEG showed any threshold from 64 to 191
-# recovers them exactly.
 fixation_threshold: 127
 input_height: 224
 input_width: 448

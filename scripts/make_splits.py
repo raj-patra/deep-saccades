@@ -1,7 +1,4 @@
-"""Write splits/splits.json and splits/fractions.json (stage 2).
-
-Both files are committed; keep them fixed.
-"""
+"""Write splits/splits.json and splits/fractions.json"""
 
 from __future__ import annotations
 

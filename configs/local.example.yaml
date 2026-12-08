@@ -1,5 +1,3 @@
-# Copy to configs/local.yaml (git-ignored) and edit per machine.
-# Relative paths are resolved against the repository root.
 machine_id: M1  # M1 | M2
 data_root: data/raw/ueyes
 processed_root: data/processed
@@ -7,5 +5,3 @@ cache_root: data/processed/cache
 output_root: outputs
 results_root: results
 weights_root: weights_cache
-# num_workers lives in configs/base.yaml (data_loader): it changes augmentation draws, so it must
-# be identical on both machines.

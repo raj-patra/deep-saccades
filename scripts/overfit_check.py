@@ -1,7 +1,4 @@
-"""Stage 4.7: overfit 16 training images (no augmentation) to check the model can learn.
-
-Usage: python scripts/overfit_check.py --backbone resnet50 [--init in1k] [--steps 300]
-"""
+"""overfit 16 training images (no augmentation) to check the model can learn"""
 
 from __future__ import annotations
 

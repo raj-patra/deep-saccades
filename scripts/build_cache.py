@@ -1,4 +1,4 @@
-"""Build the stretch-resized uint8 image / float16 heatmap cache (stage 2)."""
+"""Build the stretch-resized uint8 image / float16 heatmap cache"""
 
 from __future__ import annotations
 

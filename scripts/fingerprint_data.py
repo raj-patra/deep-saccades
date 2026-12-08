@@ -1,7 +1,4 @@
-"""Fingerprint raw data, splits and cache (stage 2).
-
-Machines sharing experiments must print identical hashes.
-"""
+"""Fingerprint raw data, splits and cache"""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Write {processed_root}/manifest.csv from the UEyes info CSV (stage 2)."""
+"""Write {processed_root}/manifest.csv from the UEyes info CSV"""
 
 from __future__ import annotations
 

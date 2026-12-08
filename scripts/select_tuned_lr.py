@@ -1,4 +1,4 @@
-"""Pick the best-val-KL LR per (backbone, init) from tuning runs (stage 5.6).
+"""Pick the best-val-KL LR per (backbone, init) from tuning runs.
 
 Usage: python scripts/select_tuned_lr.py            # show the table
        python scripts/select_tuned_lr.py --write    # also update configs/tuned_lr.yaml

@@ -1,7 +1,4 @@
-"""Generate configs/experiment/<run_id>.yaml from configs/experiments.yaml (stage 5).
-
-Stages: sanity (5.4), tune (5.6), final (E1 + E2; needs configs/tuned_lr.yaml filled in).
-"""
+"""Generate configs/experiment/<run_id>.yaml from configs/experiments.yaml"""
 
 from __future__ import annotations
 

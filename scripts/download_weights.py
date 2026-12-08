@@ -1,8 +1,4 @@
-"""Download pretrained weights into weights_root and verify SHA256 (stage 0).
-
-First machine: --write-hashes fills configs/backbones.yaml. Second machine: run without it;
-every hash must match.
-"""
+"""Download pretrained weights into weights_root and verify SHA256"""
 
 from __future__ import annotations
 

@@ -1,5 +1,3 @@
-# sha256 values are written by `python scripts/download_weights.py --write-hashes`; every later
-# download is verified against them.
 resnet50:
   tag: resnet50.tv_in1k
   family: cnn
