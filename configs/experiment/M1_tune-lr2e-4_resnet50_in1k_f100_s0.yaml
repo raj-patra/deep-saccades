@@ -1,0 +1,11 @@
+run:
+  machine: M1
+  exp: tune-lr2e-4
+  backbone: resnet50
+  init: in1k
+  fraction: 100
+  seed: 0
+optim:
+  lr: 0.0002
+schedule:
+  max_epochs: 20

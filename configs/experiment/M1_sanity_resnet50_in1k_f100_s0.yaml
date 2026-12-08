@@ -1,0 +1,10 @@
+run:
+  machine: M1
+  exp: sanity
+  backbone: resnet50
+  init: in1k
+  fraction: 100
+  seed: 0
+  any_machine: true
+schedule:
+  max_epochs: 5

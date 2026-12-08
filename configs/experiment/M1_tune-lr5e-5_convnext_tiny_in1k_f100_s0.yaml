@@ -1,0 +1,11 @@
+run:
+  machine: M1
+  exp: tune-lr5e-5
+  backbone: convnext_tiny
+  init: in1k
+  fraction: 100
+  seed: 0
+optim:
+  lr: 5.0e-05
+schedule:
+  max_epochs: 20

@@ -1,0 +1,9 @@
+run:
+  machine: M2
+  exp: e2
+  backbone: deit_small
+  init: in1k
+  fraction: 25
+  seed: 1
+optim:
+  lr: 5.0e-05

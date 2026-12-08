@@ -1,0 +1,9 @@
+run:
+  machine: M1
+  exp: e2
+  backbone: resnet50
+  init: scratch
+  fraction: 25
+  seed: 1
+optim:
+  lr: 0.001

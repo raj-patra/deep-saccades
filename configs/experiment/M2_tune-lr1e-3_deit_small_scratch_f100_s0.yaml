@@ -1,0 +1,11 @@
+run:
+  machine: M2
+  exp: tune-lr1e-3
+  backbone: deit_small
+  init: scratch
+  fraction: 100
+  seed: 0
+optim:
+  lr: 0.001
+schedule:
+  max_epochs: 20
