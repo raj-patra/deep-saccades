@@ -1,0 +1,24 @@
+info_csv: image_types.csv
+info_csv_delimiter: ";"
+images_dir: images
+heatmap_dir: saliency_maps/heatmaps_7s
+fixmap_dir: saliency_maps/fixmaps_7s
+categories: [desktop, mobile, poster, web]
+# JPEG-stored fixation maps carry compression artifacts; a pixel is a fixation if value > threshold.
+# The originals are 0/255; re-encoding clean PNG maps as JPEG showed any threshold from 64 to 191
+# recovers them exactly.
+fixation_threshold: 127
+input_height: 224
+input_width: 448
+imagenet_mean: [0.485, 0.456, 0.406]
+imagenet_std: [0.229, 0.224, 0.225]
+split_seed: 42
+val_per_category: 50
+fractions: [25, 100]
+augmentation:
+  brightness: 0.1
+  contrast: 0.1
+  saturation: 0.1
+  hue: 0.0
+  crop_scale_min: 0.85
+  crop_scale_max: 1.0

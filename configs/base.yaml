@@ -1,0 +1,36 @@
+model:
+  decoder_channels: 128
+  group_norm_groups: 32
+  grad_checkpointing: false
+loss:
+  cc_weight: 0.5
+  eps: 1.0e-7
+optim:
+  lr: 1.0e-4  # backbone LR (pretrained) or single LR (scratch); set per run after tuning
+  head_lr_multiplier: 10
+  weight_decay: 0.05
+  betas: [0.9, 0.999]
+  grad_clip_norm: 1.0
+schedule:
+  warmup_epochs: 3
+  max_epochs: 60
+  min_lr_ratio: 1.0e-6
+batch:
+  micro_batch: 8
+  accum_steps: 2
+  eval_batch: 16
+early_stopping:
+  patience: 10
+  min_delta: 1.0e-4
+data_loader:
+  # Each worker seeds its own augmentation RNG, so results depend on this value: keep it shared.
+  num_workers: 2
+amp: true
+memory_budget_gb: 7.2
+metrics:
+  # Machine epsilon (float64). Was 1e-7, which biased CC/NSS/KL on probability maps (~1e-6 per
+  # pixel at original resolution); evaluation-only, training unaffected.
+  eps: 2.220446049250313e-16
+baselines:
+  # Centre-bias Gaussian sigma as a fraction of each image side; selected on val KL only.
+  centre_sigma_grid: [0.1, 0.15, 0.2, 0.25, 0.3, 0.4, 0.5, 0.6, 0.8, 1.0]

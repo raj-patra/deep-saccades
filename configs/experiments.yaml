@@ -1,0 +1,34 @@
+# Run matrix and LR tuning protocol. Consumed by scripts/make_experiment_configs.py.
+tuning:
+  seed: 0
+  fraction: 100
+  max_epochs: 20
+  lr_grid:
+    in1k: [5.0e-5, 1.0e-4, 2.0e-4]
+    scratch: [2.0e-4, 5.0e-4, 1.0e-3]
+  runs:  # (backbone, init) pairs tuned; 25% runs reuse the 100% choice
+    - [resnet50, in1k]
+    - [convnext_tiny, in1k]
+    - [resnet50, scratch]
+    - [deit_small, in1k]
+    - [swin_tiny, in1k]
+    - [deit_small, scratch]
+sanity:  # stage 5.4: same short run on every machine, seed 0, 5 epochs
+  seed: 0
+  fraction: 100
+  max_epochs: 5
+  backbones: [resnet50, deit_small]
+  init: in1k
+  machines: [M1, M2]
+e1:
+  backbones: [resnet50, convnext_tiny, deit_small, swin_tiny]
+  init: in1k
+  fraction: 100
+  seeds: [0, 1, 2]
+e2:
+  backbones: [resnet50, deit_small]
+  seeds: [0, 1]
+  runs:  # (init, fraction); in1k f100 reuses E1 seeds 0, 1
+    - [scratch, 25]
+    - [scratch, 100]
+    - [in1k, 25]

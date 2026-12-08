@@ -1,0 +1,13 @@
+# Best val-KL learning rate per (backbone, init) from the tuning stage (stage 5.6).
+# Written by scripts/select_tuned_lr.py --write; then run
+#   python scripts/make_experiment_configs.py --stage final
+resnet50:
+  in1k: 0.0002
+  scratch: 0.001
+convnext_tiny:
+  in1k: 0.0002
+deit_small:
+  in1k: 5.0e-05
+  scratch: 0.0002
+swin_tiny:
+  in1k: 0.0001

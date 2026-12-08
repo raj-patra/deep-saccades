@@ -1,0 +1,30 @@
+# sha256 values are written by `python scripts/download_weights.py --write-hashes`; every later
+# download is verified against them.
+resnet50:
+  tag: resnet50.tv_in1k
+  family: cnn
+  out_indices: [1, 2, 3, 4]
+  machine: M1
+  weights_file: model.safetensors
+  sha256: 5d061a3c593d795bfe682d9b152bafbcf550579873492def3515b46db1189888
+convnext_tiny:
+  tag: convnext_tiny.fb_in1k
+  family: cnn
+  out_indices: [0, 1, 2, 3]
+  machine: M1
+  weights_file: model.safetensors
+  sha256: 08b9dc9c3a3a29421de7996761e176501896d1ae7fc3085cf56a643772329276
+deit_small:
+  tag: deit_small_patch16_224.fb_in1k
+  family: deit
+  block_indices: [2, 5, 8, 11]  # 0-based; blocks {3, 6, 9, 12}
+  machine: M2
+  weights_file: model.safetensors
+  sha256: 1e747b4a8d0df2cfbd3c450e8c97685d867448ab0c2ddbfb34b6885f5cb23e5b
+swin_tiny:
+  tag: swin_tiny_patch4_window7_224.ms_in1k
+  family: swin
+  out_indices: [0, 1, 2, 3]
+  machine: M2
+  weights_file: model.safetensors
+  sha256: fb01861f793143135fa0d6cd97b1631e4b33eaa3ee162bbea9e62de1c76ebac1
